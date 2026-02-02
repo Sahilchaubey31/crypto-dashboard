@@ -1,0 +1,44 @@
+.trading-chart {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.chart-header h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.chart-controls {
+  display: flex;
+  gap: 10px;
+}
+
+.chart-controls button {
+  padding: 6px 12px;
+  border: 1px solid #e5e7eb;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.3s;
+}
+
+.chart-controls button:hover {
+  background: #f3f4f6;
+}
+
+.chart-controls button.active {
+  background: #8B5CF6;
+  color: white;
+  border-color: #8B5CF6;
+}
